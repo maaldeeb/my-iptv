@@ -25,3 +25,5 @@ check:
   timeout_seconds: 12
   # عدد مرات الفشل المتتالية قبل حذف الرابط
   max_failures: 2
+  # عدد القنوات التي تُفحص بـ ffprobe في نفس الوقت للتأكد من وجود صورة فعلية
+  probe_concurrency: 40

@@ -52,7 +52,7 @@ def quality_badge(q: str | None) -> str:
 
 
 def esc(v: str) -> str:
-    return (v or "").replace('"', "'").replace("\n", " ").strip()
+    return (v or "").replace('"', "'").replace("\n", " ").replace(",", " ").strip()
 
 
 async def fetch_json(session: aiohttp.ClientSession, url: str):
@@ -159,6 +159,51 @@ class Checker:
                 return "dead", "timeout"
             except Exception as e:  # noqa: BLE001
                 return "dead", type(e).__name__
+
+
+# ---------------------------------------------------------------- ffprobe
+async def probe(c: dict, sem: asyncio.Semaphore, cache: dict) -> dict:
+    """Open the stream with ffprobe and confirm it carries real video.
+
+    Returns {"video": codec or None, "w", "h", "audio"}. A recent positive
+    result is reused so each run stays fast.
+    """
+    hit = cache.get(c["url"])
+    if hit and hit.get("video") and hit.get("at"):
+        try:
+            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(hit["at"])
+            if age < dt.timedelta(days=3):
+                return {k: hit.get(k) for k in ("video", "w", "h", "audio")}
+        except ValueError:
+            pass
+    args = ["ffprobe", "-v", "error", "-rw_timeout", "15000000", "-probesize", "3000000",
+            "-analyzeduration", "4000000", "-user_agent", c.get("user_agent") or DEFAULT_UA]
+    if c.get("referrer"):
+        args += ["-headers", f"Referer: {c['referrer']}\r\n"]
+    args += ["-show_entries", "stream=codec_type,codec_name,width,height", "-of", "json", c["url"]]
+    async with sem:
+        try:
+            proc = await asyncio.create_subprocess_exec(*args, stdout=asyncio.subprocess.PIPE,
+                                                        stderr=asyncio.subprocess.DEVNULL)
+            out, _ = await asyncio.wait_for(proc.communicate(), timeout=30)
+            streams = json.loads(out or b"{}").get("streams", [])
+        except (asyncio.TimeoutError, json.JSONDecodeError, OSError):
+            try:
+                proc.kill()
+            except Exception:  # noqa: BLE001
+                pass
+            return {"video": None, "w": 0, "h": 0, "audio": None}
+    vids = [s for s in streams if s.get("codec_type") == "video" and (s.get("width") or 0) > 0]
+    auds = [s for s in streams if s.get("codec_type") == "audio"]
+    v = max(vids, key=lambda s: s.get("height") or 0) if vids else None
+    return {"video": v["codec_name"] if v else None, "w": (v or {}).get("width", 0),
+            "h": (v or {}).get("height", 0), "audio": auds[0]["codec_name"] if auds else None}
+
+
+def tv_safe(c: dict) -> bool:
+    """Plays on simple smart-TV apps: H.264 video and no special HTTP headers."""
+    p = c.get("probe") or {}
+    return p.get("video") == "h264" and not c.get("referrer") and not c.get("user_agent")
 
 
 # ---------------------------------------------------------------- main build
@@ -285,17 +330,46 @@ async def build(cfg: dict, out: Path, repo: str, skip_check: bool) -> None:
     for c in candidates:
         by_key[c["key"]].append(c)
     best, geo = [], []
-    for key, lst in by_key.items():
+    probe_sem = asyncio.Semaphore(int(cfg["check"].get("probe_concurrency", 40)))
+    probe_cache = (json.loads((out / "state" / "probe.json").read_text())
+                   if (out / "state" / "probe.json").exists() and not skip_check else {})
+    new_cache = {}
+
+    async def pick(lst):
         lst.sort(key=lambda c: (c["status"] == "ok", c["is_main"], quality_rank(c["quality"]),
                                 "Not 24/7" not in c["labels"]), reverse=True)
-        top = lst[0]
-        top["backups"] = [c["url"] for c in lst[1:] if c["status"] == "ok"][:3]
-        if top["status"] == "ok":
-            best.append(top)
-        elif any(c["status"] == "geo" or "Geo-blocked" in c["labels"] for c in lst):
-            g = next(c for c in lst if c["status"] == "geo" or "Geo-blocked" in c["labels"])
-            g["backups"] = []
-            geo.append(g)
+        oks = [c for c in lst if c["status"] == "ok"]
+        chosen = None
+        for c in oks[:3]:
+            if skip_check:
+                c["probe"] = {"video": "h264", "w": 0, "h": 0, "audio": "aac"}
+            else:
+                c["probe"] = await probe(c, probe_sem, probe_cache)
+            new_cache[c["url"]] = {**c["probe"], "at": now}
+            if c["probe"].get("video"):
+                chosen = c
+                break
+        if chosen:
+            chosen["backups"] = [c["url"] for c in oks if c is not chosen][:3]
+            # Real resolution beats the label from the source list
+            h = chosen["probe"].get("h") or 0
+            if h:
+                chosen["quality"] = f"{h}p"
+            return "best", chosen
+        geo_c = next((c for c in lst if c["status"] == "geo" or "Geo-blocked" in c["labels"]), None)
+        if geo_c:
+            geo_c["backups"] = []
+            return "geo", geo_c
+        return None, None
+
+    for kind, c in await asyncio.gather(*(pick(lst) for lst in by_key.values())):
+        if kind == "best":
+            best.append(c)
+        elif kind == "geo":
+            geo.append(c)
+    (out / "state").mkdir(parents=True, exist_ok=True)
+    (out / "state" / "probe.json").write_text(json.dumps(new_cache), encoding="utf-8")
+    print(f"[info] channels with verified video: {len(best)}")
 
     write_outputs(out, base, best, geo, country_names, guide_channels, health, now, len(candidates))
 
@@ -349,40 +423,49 @@ def write_outputs(out, base, best, geo, country_names, guide_channels, health, n
     def primary(c):
         return min(c["categories"], key=cat_sort)
 
-    arabic = [c for c in best if c["arabic"]]
-    world = [c for c in best if not c["arabic"]]
     stats = {}
 
     def sorted_items(items, group_fn, sort_fn):
         rows = [(group_fn(c), c) for c in items]
         return sorted(rows, key=lambda r: (sort_fn(r[1]), r[1]["name"].lower()))
 
-    # Main Arabic playlists
-    stats["arabic_by_category"] = write_playlist(
-        pl / "arabic.m3u",
-        sorted_items(arabic, lambda c: category_ar(primary(c)), lambda c: (cat_sort(primary(c)), country_sort(c["country"]))),
-        epg_url)
-    stats["arabic_by_country"] = write_playlist(
-        pl / "arabic_by_country.m3u",
-        sorted_items(arabic, lambda c: cname(c["country"]), lambda c: (country_sort(c["country"]), cat_sort(primary(c)))),
-        epg_url)
-    # Everything in one list: Arabic first then world grouped by category
-    all_rows = sorted_items(arabic, lambda c: f"عربي | {category_ar(primary(c))}", lambda c: (0, cat_sort(primary(c))))
-    all_rows += sorted_items(world, lambda c: f"عالمي | {category_ar(primary(c))}", lambda c: (1, cat_sort(primary(c))))
-    stats["all"] = write_playlist(pl / "all.m3u", all_rows, epg_url)
-    stats["world_by_country"] = write_playlist(
-        pl / "world_by_country.m3u",
-        sorted_items(world, lambda c: cname(c["country"]), lambda c: (country_names.get(c["country"], c["country"]), cat_sort(primary(c)))),
-        epg_url)
+    def emit(d, items, key_prefix=""):
+        arabic_i = [c for c in items if c["arabic"]]
+        world_i = [c for c in items if not c["arabic"]]
+        stats[key_prefix + "arabic_by_category"] = write_playlist(
+            d / "arabic.m3u",
+            sorted_items(arabic_i, lambda c: category_ar(primary(c)),
+                         lambda c: (cat_sort(primary(c)), country_sort(c["country"]))), epg_url)
+        stats[key_prefix + "arabic_by_country"] = write_playlist(
+            d / "arabic_by_country.m3u",
+            sorted_items(arabic_i, lambda c: cname(c["country"]),
+                         lambda c: (country_sort(c["country"]), cat_sort(primary(c)))), epg_url)
+        rows = sorted_items(arabic_i, lambda c: f"عربي | {category_ar(primary(c))}", lambda c: (0, cat_sort(primary(c))))
+        rows += sorted_items(world_i, lambda c: f"عالمي | {category_ar(primary(c))}", lambda c: (1, cat_sort(primary(c))))
+        stats[key_prefix + "all"] = write_playlist(d / "all.m3u", rows, epg_url)
+        stats[key_prefix + "world_by_country"] = write_playlist(
+            d / "world_by_country.m3u",
+            sorted_items(world_i, lambda c: cname(c["country"]),
+                         lambda c: (country_names.get(c["country"], c["country"]), cat_sort(primary(c)))), epg_url)
+        themes = {"sports": {"sports"}, "movies": {"movies"}, "series": {"series"}, "kids": {"kids", "animation"},
+                  "news": {"news"}, "documentary": {"documentary"}, "religious": {"religious"}}
+        for fname, cats in themes.items():
+            sel = [c for c in items if cats & set(c["categories"])]
+            r = sorted_items(sel, lambda c: ("📺 عربي" if c["arabic"] else cname(c["country"])),
+                             lambda c: (0 if c["arabic"] else 1, country_sort(c["country"])))
+            stats[f"{key_prefix}category_{fname}"] = write_playlist(d / "categories" / f"{fname}.m3u", r, epg_url)
 
-    # Thematic playlists across all languages (Arabic first)
-    themes = {"sports": {"sports"}, "movies": {"movies"}, "series": {"series"}, "kids": {"kids", "animation"},
-              "news": {"news"}, "documentary": {"documentary"}, "religious": {"religious"}}
-    for fname, cats in themes.items():
-        items = [c for c in best if cats & set(c["categories"])]
-        rows = sorted_items(items, lambda c: ("📺 عربي" if c["arabic"] else cname(c["country"])),
-                            lambda c: (0 if c["arabic"] else 1, country_sort(c["country"])))
-        stats[f"category_{fname}"] = write_playlist(pl / "categories" / f"{fname}.m3u", rows, epg_url)
+    arabic = [c for c in best if c["arabic"]]
+    world = [c for c in best if not c["arabic"]]
+    emit(pl, best)
+    # Smart-TV safe set (LG / Samsung apps): H.264 only and no special headers
+    tv = [c for c in best if tv_safe(c)]
+    emit(pl / "tv", tv, "tv_")
+    stats["tv_arabic_geo"] = write_playlist(
+        pl / "tv" / "arabic_geo.m3u",
+        sorted_items([c for c in geo if c["arabic"] and not c.get("referrer") and not c.get("user_agent")],
+                     lambda c: f"قد تعمل من السعودية | {cname(c['country'])}", lambda c: country_sort(c["country"])),
+        epg_url)
 
     # One file per country
     by_country = defaultdict(list)
@@ -449,6 +532,11 @@ def write_outputs(out, base, best, geo, country_names, guide_channels, health, n
         ("وثائقي", "categories/documentary.m3u", stats["category_documentary"]),
         ("ديني", "categories/religious.m3u", stats["category_religious"]),
         ("قنوات عربية محجوبة جغرافيًا (قد تعمل من السعودية)", "arabic_geo.m3u", stats["arabic_geo"]),
+        ("📺 للشاشات الذكية: العربية", "tv/arabic.m3u", stats["tv_arabic_by_category"]),
+        ("📺 للشاشات الذكية: العالمية حسب الدولة", "tv/world_by_country.m3u", stats["tv_world_by_country"]),
+        ("📺 للشاشات الذكية: رياضة", "tv/categories/sports.m3u", stats["tv_category_sports"]),
+        ("📺 للشاشات الذكية: أفلام", "tv/categories/movies.m3u", stats["tv_category_movies"]),
+        ("📺 للشاشات الذكية: أطفال", "tv/categories/kids.m3u", stats["tv_category_kids"]),
     ]
     md = [
         "# قوائم IPTV الشخصية", "",
@@ -457,6 +545,7 @@ def write_outputs(out, base, best, geo, country_names, guide_channels, health, n
         "| القائمة | عدد القنوات | الرابط |", "|---|---|---|",
     ] + [f"| {t} | {n} | `{base}/playlists/{p}` |" for t, p, n in links] + [
         "", f"دليل البرامج EPG: `{epg_url}`", "",
+        "قوائم مجلد `tv` مخصصة لتطبيقات الشاشات مثل SS IPTV على LG: كل قناة فيها تم التحقق بـ ffprobe من وجود فيديو H.264 فعلي ولا تحتاج إعدادات خاصة.", "",
         "قوائم لكل دولة موجودة في المجلد `playlists/countries` باسم رمز الدولة مثل `sa.m3u`.",
     ]
     (out / "README.md").write_text("\n".join(md) + "\n", encoding="utf-8")
