@@ -1,0 +1,90 @@
+name: تحديث القنوات
+
+on:
+  schedule:
+    # يوميًا الساعة 3:17 فجرًا بتوقيت الرياض و3:17 عصرًا
+    - cron: "17 0,12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config.yml", "scripts/**", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: جلب آخر نسخة منشورة (لحفظ سجل صحة الروابط والدليل)
+        run: |
+          git fetch origin playlists --depth=1 && git worktree add out origin/playlists || mkdir -p out
+          ls out || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: تثبيت المتطلبات
+        run: pip install -r requirements.txt
+
+      - name: بناء القوائم وفحص الروابط
+        run: python scripts/build.py --config config.yml --out out --repo "${{ github.repository }}"
+
+      - uses: actions/setup-node@v4
+        if: hashFiles('out/epg/channels.xml') != ''
+        with:
+          node-version: "22"
+
+      - name: جلب دليل البرامج EPG
+        continue-on-error: true
+        timeout-minutes: 45
+        run: |
+          set -e
+          n=$(grep -c "<channel " out/epg/channels.xml || true)
+          echo "EPG channels: $n"
+          [ "$n" -gt 0 ] || exit 0
+          git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg
+          npm install --no-audit --no-fund
+          npm run grab --- --channels="$GITHUB_WORKSPACE/out/epg/channels.xml" --output=/tmp/guide.xml --days=2 --maxConnections=10 --timeout=15000
+          [ -s /tmp/guide.xml ] && gzip -9 -c /tmp/guide.xml > "$GITHUB_WORKSPACE/out/epg/guide.xml.gz"
+          ls -la "$GITHUB_WORKSPACE/out/epg"
+
+      - name: نشر القوائم على فرع playlists
+        run: |
+          cd out
+          rm -f .git
+          git init -q -b playlists
+          git config user.name "iptv-bot"
+          git config user.email "iptv-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "تحديث $(date -u +%F' '%H:%M) UTC"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" playlists
+
+      - name: تنبيه Telegram (اختياري)
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          [ -n "$TG_TOKEN" ] && [ -n "$TG_CHAT" ] || exit 0
+          msg=$(python - <<'EOF'
+          import json, os
+          try:
+              r = json.load(open("out/report.json"))
+              print(f"تحديث IPTV: {os.environ['JOB_STATUS']}\nقنوات عاملة: {r['channels_working']}\nعربية: {r['arabic_working']}\nمحجوبة جغرافيًا: {r['arabic_geo_blocked']}")
+          except Exception:
+              print(f"تحديث IPTV فشل: {os.environ['JOB_STATUS']}")
+          EOF
+          )
+          curl -s "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" --data-urlencode "chat_id=${TG_CHAT}" --data-urlencode "text=${msg}" >/dev/null

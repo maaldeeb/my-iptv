@@ -1,0 +1,27 @@
+# إعدادات منظومة IPTV الشخصية
+# عدّل هذا الملف فقط لتغيير المصادر والفلاتر
+
+# رابط نشر القوائم (يُملأ تلقائيًا في GitHub Actions)
+publish_base: "https://raw.githubusercontent.com/{repo}/playlists"
+
+sources:
+  iptv_org_api: "https://iptv-org.github.io/api"
+  extra_m3u:
+    - name: "Free-TV"
+      url: "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+
+# لغات المحتوى العربي (ISO 639-3)
+arabic_languages: [ara, arz, afb, apc, ary, arq, acm, ajp, apd, aeb, ayl, ars]
+
+# الدول العربية (ISO 3166-1)
+arab_countries: [SA, AE, KW, QA, BH, OM, YE, IQ, SY, JO, LB, PS, EG, SD, LY, TN, DZ, MA, MR, SO, DJ, KM]
+
+# فئات تُستبعد دائمًا
+excluded_categories: [xxx]
+
+# فحص الروابط
+check:
+  concurrency: 80
+  timeout_seconds: 12
+  # عدد مرات الفشل المتتالية قبل حذف الرابط
+  max_failures: 2
