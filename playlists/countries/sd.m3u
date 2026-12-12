@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="أخبار",Dabanga TV FHD
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd" tvg-name="Sudan TV" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="منوعات",Sudan TV
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8

@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="ZitataTV.mq" tvg-name="Zitata TV" tvg-logo="https://i.imgur.com/KJmefse.png" group-title="عام",Zitata TV FHD
+https://live.zitata.tv/direct-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TVFamille.mq" tvg-name="TV Famille" tvg-logo="https://i.imgur.com/Kbfihk5.png" group-title="ديني",TV Famille HD
+https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
+#EXTINF:-1 tvg-id="FUSIONTV.mq" tvg-name="FUSION TV" tvg-logo="https://i.imgur.com/WMrYEgH.png" group-title="موسيقى",FUSION TV FHD
+https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
+#EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq" tvg-name="Identite Tele Caraibes" tvg-logo="https://i.imgur.com/Atsf6Cd.png" group-title="موسيقى",Identite Tele Caraibes FHD
+https://vdo2.pro-fhi.net:3769/stream/play.m3u8
+#EXTINF:-1 tvg-id="TeleZoukla.mq" tvg-name="Tele Zoukla" tvg-logo="https://i.imgur.com/lWYKgPC.png" group-title="موسيقى",Tele Zoukla HD
+https://vdo.pro-fhi.net:3228/stream/play.m3u8

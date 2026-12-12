@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" tvg-logo="https://i.imgur.com/udSzfHD.png" group-title="عام",Tele Tchad FHD
+https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8

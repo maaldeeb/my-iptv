@@ -1,0 +1,21 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="Telearuba.aw" tvg-name="Telearuba" tvg-logo="https://i.imgur.com/PY3P0aM.png" group-title="عام",Telearuba FHD
+https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8
+#EXTINF:-1 tvg-id="NosIslaTV.aw" tvg-name="Nos Isla TV" tvg-logo="https://i.imgur.com/sH7ZkPx.png" group-title="ترفيه",Nos Isla TV FHD
+https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
+#EXTINF:-1 tvg-id="CoolFM989.aw" tvg-name="Cool FM 98.9" tvg-logo="https://i.imgur.com/uGE6lZ2.png" group-title="موسيقى",Cool FM 98.9 FHD
+https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
+#EXTINF:-1 tvg-id="HeartRadioAruba.aw" tvg-name="Heart Radio Aruba" tvg-logo="https://i.imgur.com/MKZCskA.png" group-title="موسيقى",Heart Radio Aruba FHD
+https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
+#EXTINF:-1 tvg-id="Power1017FM.aw" tvg-name="Power 101.7 FM" tvg-logo="https://i.imgur.com/bkQrXjB.png" group-title="موسيقى",Power 101.7 FM HD
+https://vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8
+#EXTINF:-1 tvg-id="VIPTV.aw" tvg-name="VIP TV" tvg-logo="https://i.imgur.com/6N0qITv.png" group-title="موسيقى",VIP TV FHD
+https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
+#EXTINF:-1 tvg-id="WavezFM.aw" tvg-name="Wavez FM" tvg-logo="https://i.imgur.com/uyROZSS.png" group-title="موسيقى",Wavez FM FHD
+https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
+#EXTINF:-1 tvg-id="X1027FM.aw" tvg-name="X 102.7 FM" tvg-logo="https://i.imgur.com/28b810Y.png" group-title="موسيقى",X 102.7 FM HD
+https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
+#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-name="Balchi TV" tvg-logo="https://i.imgur.com/XlCaZvF.png" group-title="ثقافة",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ArubaTV.aw" tvg-name="Aruba.TV" tvg-logo="https://i.imgur.com/9fWY09U.png" group-title="سفر",Aruba.TV FHD
+https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8

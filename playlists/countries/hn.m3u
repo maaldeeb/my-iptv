@@ -1,0 +1,115 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="AlsaciasTelevision.hn" tvg-name="Alsacias Television" tvg-logo="https://i.imgur.com/SbuD1UW.png" group-title="عام",Alsacias Television HD
+https://s.emisoras.tv:8081/atv/index.m3u8
+#EXTINF:-1 tvg-id="AZATVHD.hn" tvg-name="AZA TV HD" tvg-logo="https://i.imgur.com/Jytpy32.png" group-title="عام",AZA TV HD FHD
+https://novacasthd.com/hls/azatvhn/index.m3u8
+#EXTINF:-1 tvg-id="AztecaHonduras.hn" tvg-name="Azteca Honduras" tvg-logo="https://i.imgur.com/sxFh1dw.png" group-title="عام",Azteca Honduras HD
+https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
+#EXTINF:-1 tvg-id="Canal11.hn" tvg-name="Canal 11" tvg-logo="https://i.imgur.com/Sht2Rd4.png" group-title="عام",Canal 11 FHD
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal5ElLider.hn" tvg-name="Canal 5 El Lider" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="عام",Canal 5 El Lider HD
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
+#EXTINF:-1 tvg-id="Canal7TalangaVision.hn" tvg-name="Canal 7 Talanga Vision" tvg-logo="https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png" group-title="عام",Canal 7 Talanga Vision HD
+https://amixtv.com:8081/talangavision/index.m3u8
+#EXTINF:-1 tvg-id="CHTV.hn" tvg-name="CHTV" tvg-logo="https://i.imgur.com/QLQgwc6.png" group-title="عام",CHTV FHD
+https://viewhn.com/chtv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="GloboTV.hn" tvg-name="Globo TV" tvg-logo="https://i.imgur.com/hxGvZ77.png" group-title="عام",Globo TV HD
+https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
+#EXTINF:-1 tvg-id="MulticableTVLasVegas.hn" tvg-name="Multicable TV Las Vegas" tvg-logo="https://i.imgur.com/QYo1eVF.png" http-referrer="https://multicablemas.com/" group-title="عام",Multicable TV Las Vegas FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
+#EXTINF:-1 tvg-id="MulticableTVMorazan.hn" tvg-name="Multicable TV Morazan" tvg-logo="https://i.imgur.com/QYo1eVF.png" http-referrer="https://multicablemas.com/" group-title="عام",Multicable TV Morazan FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
+#EXTINF:-1 tvg-id="MulticableTVRioLindo.hn" tvg-name="Multicable TV Rio Lindo" tvg-logo="https://i.imgur.com/QYo1eVF.png" http-referrer="https://multicablemas.com/" group-title="عام",Multicable TV Rio Lindo FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8
+#EXTINF:-1 tvg-id="MulticableTVSanAntonio.hn" tvg-name="Multicable TV San Antonio" tvg-logo="https://i.imgur.com/QYo1eVF.png" http-referrer="https://multicablemas.com/" group-title="عام",Multicable TV San Antonio FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
+#EXTINF:-1 tvg-id="PuringlaTV.hn" tvg-name="Puringla TV" tvg-logo="https://i.imgur.com/CGyjxPO.jpg" group-title="عام",Puringla TV HD
+https://stmv2.srvif.com/puringla/puringla/playlist.m3u8
+#EXTINF:-1 tvg-id="SulaTV.hn" tvg-name="Sula TV" tvg-logo="https://i.imgur.com/v90r5jS.png" http-referrer="https://multicablemas.com/" group-title="عام",Sula TV FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
+#EXTINF:-1 tvg-id="Telemas.hn" tvg-name="Telemas" tvg-logo="https://i.imgur.com/eORs1yt.jpg" group-title="عام",Telemas FHD
+https://s.emisoras.tv:8081/telemas/index.m3u8
+#EXTINF:-1 tvg-id="TelevisionMetropolis191.hn" tvg-name="Television Metropolis 19.1" tvg-logo="https://i.imgur.com/X5C1GzB.png" group-title="عام",Television Metropolis 19.1 FHD
+https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionMetropolis192.hn" tvg-name="Television Metropolis 19.2" tvg-logo="https://i.imgur.com/QaocW5x.png" group-title="عام",Television Metropolis 19.2 FHD
+https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionOlanchana.hn" tvg-name="Television Olanchana" tvg-logo="https://i.imgur.com/8LnLEQz.png" group-title="عام",Television Olanchana HD
+https://viewhn.com/canal30/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentroHD.hn" tvg-name="TV Centro HD" tvg-logo="https://i.imgur.com/bcfmqHb.png" group-title="عام",TV Centro HD HD
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+#EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-name="Buendia TV" tvg-logo="https://i.imgur.com/m5hNyNE.png" group-title="أخبار",Buendia TV FHD
+https://novacasthd.com/hls/buendiamundo/index.m3u8
+#EXTINF:-1 tvg-id="ICNDigital.hn" tvg-name="ICN Digital" tvg-logo="https://i.imgur.com/UCZVQgj.png" group-title="أخبار",ICN Digital HD
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
+#EXTINF:-1 tvg-id="LencaTV.hn" tvg-name="Lenca TV" tvg-logo="https://i.imgur.com/fc5IHSy.png" group-title="أخبار",Lenca TV HD
+https://lencatelevision.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MasNoticiasTelevision.hn" tvg-name="Mas Noticias Television" tvg-logo="https://i.imgur.com/FG4nfRX.jpg" group-title="أخبار",Mas Noticias Television HD
+https://www.amixtv.com:8081/mntvh/index.m3u8
+#EXTINF:-1 tvg-id="RCVTV.hn" tvg-name="RCV TV" tvg-logo="https://i.imgur.com/0TEeEFG.jpg" group-title="أخبار",RCV TV FHD
+https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
+#EXTINF:-1 tvg-id="TSi.hn" tvg-name="TSi" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="أخبار",TSi HD
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
+#EXTINF:-1 tvg-id="UNETV.hn" tvg-name="UNE TV" tvg-logo="https://unetvhn.com/wp-content/uploads/2022/09/logo-1.png" group-title="أخبار",UNE TV HD
+http://45.166.93.156:9999/play/a0jo/index.m3u8
+#EXTINF:-1 tvg-id="TigoSports.hn" tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="رياضة",Tigo Sports
+http://186.33.57.100:8000/play/a2r7/index.m3u8
+#EXTINF:-1 tvg-id="DiosTeVeKids.hn" tvg-name="Dios Te Ve Kids" tvg-logo="https://i.imgur.com/GnZicVH.png" group-title="أطفال",Dios Te Ve Kids HD
+https://s.emisoras.tv:8081/diostevekids/index.m3u8
+#EXTINF:-1 tvg-id="CCIChannel.hn" tvg-name="CCI Channel" tvg-logo="https://i.imgur.com/c6hm03f.png" group-title="ديني",CCI Channel FHD
+https://livestream.mediacci.com/ccitv/index.m3u8
+#EXTINF:-1 tvg-id="CholutecaTV.hn" tvg-name="Choluteca TV" tvg-logo="https://i.imgur.com/mpc4Isd.png" group-title="ديني",Choluteca TV FHD
+https://s.emisoras.tv:8081/cholutecatv/index.m3u8
+#EXTINF:-1 tvg-id="DiosTeVe.hn" tvg-name="Dios Te Ve" tvg-logo="https://i.imgur.com/7hNwUV2.png" group-title="ديني",Dios Te Ve FHD
+https://s.emisoras.tv:8081/diostevetv/index.m3u8
+#EXTINF:-1 tvg-id="EbenezerTV.hn" tvg-name="Ebenezer TV" tvg-logo="https://i.imgur.com/IC30j61.png" group-title="ديني",Ebenezer TV FHD
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
+#EXTINF:-1 tvg-id="EmanuelTV.hn" tvg-name="Emanuel TV" tvg-logo="https://i.imgur.com/I9ChVMD.png" group-title="ديني",Emanuel TV FHD
+https://live2.teve.pro/live/emanueltv/index.m3u8
+#EXTINF:-1 tvg-id="JBNTV.hn" tvg-name="JBN TV" tvg-logo="https://i.imgur.com/4EbHIvf.png" group-title="ديني",JBN TV FHD
+https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
+#EXTINF:-1 tvg-id="JEMRTV.hn" tvg-name="JEMR TV" tvg-logo="https://i.imgur.com/CnR2m66.png" group-title="ديني",JEMR TV FHD
+https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="KerussoTV.hn" tvg-name="Kerusso TV" tvg-logo="https://i.imgur.com/S79uof0.png" group-title="ديني",Kerusso TV HD
+https://s.emisoras.tv:8081/kerussotv/index.m3u8
+#EXTINF:-1 tvg-id="RadioFiestadeMilagrosTV.hn" tvg-name="Radio Fiesta de Milagros TV" tvg-logo="https://i.imgur.com/hqYPAYL.png" group-title="ديني",Radio Fiesta de Milagros TV FHD
+https://tv.webmedialive.com/fiestatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SuyapaTV.hn" tvg-name="Suyapa TV" tvg-logo="https://i.imgur.com/I7GuToz.png" group-title="ديني",Suyapa TV FHD
+https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEstrella.hn" tvg-name="TV Estrella" tvg-logo="https://i.imgur.com/QqSR7l7.png" group-title="ديني",TV Estrella HD
+https://s.emisoras.tv:8081/tve/index.m3u8
+#EXTINF:-1 tvg-id="UncionTV.hn" tvg-name="Uncion TV" tvg-logo="https://i.imgur.com/Amf1a0C.jpeg" http-referrer="https://multicablemas.com/" group-title="ديني",Uncion TV FHD
+#EXTVLCOPT:http-referrer=https://multicablemas.com/
+https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
+#EXTINF:-1 tvg-id="EDNTV.hn" tvg-name="EDN TV" tvg-logo="https://i.imgur.com/5fPsYTz.png" group-title="ترفيه",EDN TV FHD
+https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
+#EXTINF:-1 tvg-id="GirasolTV.hn" tvg-name="Girasol TV" tvg-logo="https://i.imgur.com/2t7A2yg.png" group-title="ترفيه",Girasol TV FHD
+https://s.emisoras.tv:8081/girasoltv/index.m3u8
+#EXTINF:-1 tvg-id="MetroTV.hn" tvg-name="Metro TV" tvg-logo="https://i.imgur.com/BqS8BHi.png" group-title="ترفيه",Metro TV FHD
+https://s.emisoras.tv:8081/metrotv/index.m3u8
+#EXTINF:-1 tvg-id="RadioOmegaTV.hn" tvg-name="Radio Omega TV" tvg-logo="https://i.ibb.co/nfJhQMx/Bj7qf5-Tb-Z9.jpg" group-title="ترفيه",Radio Omega TV FHD
+https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8
+#EXTINF:-1 tvg-id="RSVHonduras.hn" tvg-name="RSV Honduras" tvg-logo="https://i.imgur.com/yr7Ellh.jpg" group-title="ترفيه",RSV Honduras FHD
+https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentro272HD.hn" tvg-name="TV Centro 27.2 HD" tvg-logo="https://i.imgur.com/Wo2scQf.jpg" group-title="ترفيه",TV Centro 27.2 HD HD
+https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
+#EXTINF:-1 tvg-id="ImagenFM1051.hn" tvg-name="Imagen FM 105.1" tvg-logo="https://i.ibb.co/C9zjz9p/343159606-190989583743350-3489987129696505785-n.jpg" group-title="موسيقى",Imagen FM 105.1 HD
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="LaTop1029.hn" tvg-name="La Top 102.9" tvg-logo="https://i.imgur.com/ZqwLPag.jpg" group-title="موسيقى",La Top 102.9 FHD
+https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
+#EXTINF:-1 tvg-id="LaTop1077.hn" tvg-name="La Top 107.7" tvg-logo="https://i.imgur.com/vgHhh1W.jpg" group-title="موسيقى",La Top 107.7 FHD
+https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioIdeal.hn" tvg-name="Radio Ideal" tvg-logo="https://i.imgur.com/chPfoOs.png" group-title="موسيقى",Radio Ideal HD
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="CampusTV.hn" tvg-name="Campus TV" tvg-logo="https://i.imgur.com/E1TmADM.png" group-title="تعليم",Campus TV
+https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8
+#EXTINF:-1 tvg-id="STVETelebasica.hn" tvg-name="STVE Telebasica" tvg-logo="https://i.imgur.com/nUsq67m.png" group-title="تعليم",STVE Telebasica FHD
+https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleceiba.hn" tvg-name="Teleceiba" tvg-logo="https://i.imgur.com/oPSfsvy.png" group-title="منوعات",Teleceiba FHD
+http://45.238.141.222:8000/play/a0pf/index.m3u8
+#EXTINF:-1 tvg-id="TVCopan.hn" tvg-name="TV Copan" tvg-logo="https://i.imgur.com/JiPmRFr.png" group-title="منوعات",TV Copan HD
+https://s.emisoras.tv:8081/tvcopan/index.m3u8

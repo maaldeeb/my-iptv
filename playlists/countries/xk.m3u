@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="TVArta.xk" tvg-name="TV Arta" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="أخبار",TV Arta HD
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+#EXTINF:-1 tvg-id="RTK3.xk" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="منوعات",RTK 3 HD
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
+#EXTINF:-1 tvg-id="TVDielli.xk" tvg-name="TV Dielli" tvg-logo="https://i.imgur.com/kLl3ar5.png" group-title="منوعات",TV Dielli HD
+http://stream.tvdielli.com:8081/dielli/index.m3u8
+#EXTINF:-1 tvg-id="TVSyri.xk" tvg-name="TV Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="منوعات",TV Syri HD
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8

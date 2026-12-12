@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="TVGEInternacional.gq" tvg-name="TVGE Internacional" tvg-logo="https://i.imgur.com/nwaiGER.png" group-title="عام",TVGE Internacional
+https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SolTV.gq" tvg-name="SolTV" tvg-logo="https://i.imgur.com/TJHk6Va.png" group-title="ترفيه",SolTV HD
+https://stream.solmediaeg.com/soltv/soltv.m3u8

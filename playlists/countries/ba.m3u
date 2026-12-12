@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="RTVHB.ba" tvg-name="RTV HB" tvg-logo="https://i.imgur.com/6FNL8Iv.png" group-title="عام",RTV HB
+https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
+#EXTINF:-1 tvg-id="NewsmaxBalkans.ba" tvg-name="Newsmax Balkans" tvg-logo="https://i.imgur.com/BXFPz8c.png" group-title="أخبار",Newsmax Balkans FHD
+https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
+#EXTINF:-1 tvg-id="BNTV.ba" tvg-name="BN TV" tvg-logo="https://i.imgur.com/DUBvfWb.png" group-title="منوعات",BN TV HD
+https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
+#EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS plus" tvg-logo="https://i.imgur.com/k06WvYl.png" group-title="منوعات",RTRS plus HD
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVZenica.ba" tvg-name="RTV Zenica" tvg-logo="https://i.imgur.com/TKUaflB.png" group-title="منوعات",RTV Zenica HD
+https://stream.rtvze.ba/live/123/123.m3u8
+#EXTINF:-1 tvg-id="Televizija5.ba" tvg-name="Televizija 5" tvg-logo="https://i.imgur.com/znpvJys.png" group-title="منوعات",Televizija 5
+https://balkanmedia.dynu.net/hls/tv5web.m3u8

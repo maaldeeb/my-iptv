@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="Aflam.sa" site_id="989622">Aflam</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlArabiyaEnglish.sa" site_id="49923569816895">Al Arabiya English</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="AlEkhbariya.sa" site_id="1#38#السعودية الإخبارية">Al Ekhbariya</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="AlHadath.sa" site_id="9910">Al Hadath</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlkhuzamaRadio.sa" site_id="1029746">Alkhuzama Radio</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="AlQuranAlKareemTV.sa" site_id="9963">Al Quran Al Kareem TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlRiyadhRadio.sa" site_id="1#33#Riyad Radio">Al Riyadh Radio</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlSaudiya.sa" site_id="1352">Al Saudiya</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlSaudiyaAlaan.sa" site_id="999927">Al Saudiya Alaan</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlSunnahAlNabawiyahTV.sa" site_id="946942">Al Sunnah Al Nabawiyah TV</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AsharqDiscovery.sa" site_id="1001845">Asharq Discovery</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AsharqDocumentary.sa" site_id="997605">Asharq Documentary</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AsharqNews.sa" site_id="862837">Asharq News</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="BabAlHara.sa" site_id="975435">Bab Al Hara</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="BigTimePlus.sa" site_id="49922904934759">Big Time Plus</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="Fairuz.sa" site_id="49923172215352">Fairuz</channel>
+  <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="IqraaAfricaEurope.sa" site_id="90516">Iqraa Africa &amp; Europe</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="IqraaArabic.sa" site_id="49923697660442">Iqraa Arabic</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="JeddahRadio.sa" site_id="1#33#Jedda Radio">Jeddah Radio</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="LBC.sa" site_id="1341">LBC</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MajidAlMohandis.sa" site_id="49922763891977">Majid Al Mohandis</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="MakkahTV.sa" site_id="1#33#Makkah TV">Makkah TV</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="Maraya.sa" site_id="988045">Maraya</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCMasrDrama.sa" site_id="1399">MBC Masr Drama</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="MBCMood.sa" site_id="411">MBC Mood</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCPlusDrama.sa" site_id="1131">MBC+ Drama</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MoviesAction.sa" site_id="986064">Movies Action</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MoviesThriller.sa" site_id="986069">Movies Thriller</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="PanoramaFM.sa" site_id="388566">Panorama FM</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="RabehSaqer.sa" site_id="49923172117967">Rabeh Saqer</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="RotanaCinemaKSA.sa" site_id="1289">Rotana Cinema KSA</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="RotanaClassic.sa" site_id="1217">Rotana Classic</channel>
+  <channel site="rotana.net" lang="ar" xmltv_id="RotanaClip.sa" site_id="443">Rotana Clip</channel>
+  <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="RotanaMusic.sa" site_id="90519">Rotana Music</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="SaudiThaqafiyaTV.sa" site_id="9047">Saudi Thaqafiya TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="SBC.sa" site_id="1297">SBC</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="Tarab.sa" site_id="49922763510387">Tarab</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="ThikrayatTV.sa" site_id="1366">Thikrayat TV</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="Alarabiya.ae" site_id="387286">Alarabiya</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlArabiyaBusiness.ae" site_id="1003218">Al Arabiya Business</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlArabiyaPrograms.ae" site_id="49923733029294">Al Arabiya Programs</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlQamarTV.ae" site_id="1#33#Al Qamar TV">Al Qamar TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlSharqiyaMinKabla.ae" site_id="1269">Al Sharqiya Min Kabla</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="CartoonNetworkArabic.ae" site_id="1242">Cartoon Network Arabic</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="CNBCArabiya.ae" site_id="1#33#CNBC Arabiya">CNBC Arabiya</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBC1.ae" site_id="1127">MBC 1</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBC4.ae" site_id="1129">MBC 4</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBC5.ae" site_id="1354">MBC 5</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCBollywood.ae" site_id="1259">MBC Bollywood</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCDrama.ae" site_id="1194">MBC Drama</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBCFM.ae" site_id="388567">MBC FM</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBCPersia.ae" site_id="418308">MBC Persia</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="NickelodeonArabia.ae" site_id="5663">Nickelodeon Arabia</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="SharjahTV.ae" site_id="1188">Sharjah TV</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="SkyNewsArabia.ae" site_id="2015">Sky News Arabia</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="SpacetoonArabic.ae" site_id="1#38#سبيس تون">Spacetoon Arabic</channel>
+  <channel site="bein.com" lang="ar" xmltv_id="StarWorldMiddleEast.ae" site_id="entertainment#16">Star World Middle East</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="KTV1.kw" site_id="1310">KTV 1</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="KTV2.kw" site_id="1#38#دولة الكويت - الثانية">KTV 2</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlArabyTV2.qa" site_id="1382">Al Araby TV 2</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="AlArabyTV.qa" site_id="3800">Al Araby TV</channel>
+  <channel site="aljazeera.com" lang="ar" xmltv_id="AlJazeera2.qa" site_id="aja#aj2">Al Jazeera 2</channel>
+  <channel site="aljazeera.com" lang="ar" xmltv_id="AlJazeera.qa" site_id="aja#">Al Jazeera</channel>
+  <channel site="sky.com" lang="it" xmltv_id="AlJazeeraMubasher.qa" site_id="IT#5161">Al Jazeera Mubasher</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="AlRayyanTV.qa" site_id="1#38#الريان">Al Rayyan TV</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="QatarTelevision2.qa" site_id="1#38#قطر 2">Qatar Television 2</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="QatarTelevision.qa" site_id="1319">Qatar Television</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="BahrainInternational.bh" site_id="1#33#Bahrain International">Bahrain International</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="BahrainTV.bh" site_id="1368">Bahrain TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlistiqamaTV.om" site_id="1#33#Alistiqama TV">Alistiqama TV</channel>
+  <channel site="ayn.om" lang="ar" xmltv_id="OmanSportsTV.om" site_id="159/قناة-عمان-الرياضية">Oman Sports TV</channel>
+  <channel site="ayn.om" lang="ar" xmltv_id="OmanTV.om" site_id="158/قناة-عمان-العامة">Oman TV</channel>
+  <channel site="ayn.om" lang="ar" xmltv_id="OmanTVCultural.om" site_id="160/قناة-عمان-الثقافية">Oman TV Cultural</channel>
+  <channel site="ayn.om" lang="ar" xmltv_id="OmanTVMubashir.om" site_id="161/قناة-عمان-مباشر">Oman TV Mubashir</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlSahatTV.ye" site_id="1#33#Al Sahat TV">Al-Sahat TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlghadeerTV.iq" site_id="1#33#Alghadeer TV">Alghadeer TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlIraqia.iq" site_id="1349">Al Iraqia</channel>
+  <channel site="sky.com" lang="it" xmltv_id="AlIraqiaNews.iq" site_id="IT#5171">Al Iraqia News</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlRasheedTV.iq" site_id="1306">Al Rasheed TV</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="AlSharqiya.iq" site_id="1#38#الشرقية">Al Sharqiya</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="AlSharqiyaNews.iq" site_id="1#38#الشرقية للأخبار">Al Sharqiya News</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AmozhgaryTV.iq" site_id="1#33#Amozhgary TV">Amozhgary TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AnwarTV2.iq" site_id="1#33#Al Anwar TV 2">Anwar TV2</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="DijlahTV.iq" site_id="1385">Dijlah TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="ImamHusseinTV2.iq" site_id="1#33#Imam Hussein TV 2">Imam Hussein TV 2</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="IraqFuture.iq" site_id="1#33#Iraq Future TV">Iraq Future</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="Kurdistan24.iq" site_id="1#33#Kurdistan 24">Kurdistan 24</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="Kurdsat.iq" site_id="1#33#Kurdsat">Kurdsat</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="ManuChat.iq" site_id="1#33#Manu Chat">Manu Chat</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCIraq.iq" site_id="1340">MBC Iraq</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="PayamTV.iq" site_id="1#33#Payam TV">Payam TV</channel>
+  <channel site="tv.blue.ch" lang="en" xmltv_id="RudawTV.iq" site_id="372">Rudaw TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="UTV.iq" site_id="1367">UTV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AmmanTV.jo" site_id="1298">Amman TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="JordanTV.jo" site_id="1314">Jordan TV</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="AlSouriyaTV.sy" site_id="49923775805582">Al-Souriya TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="Althania.sy" site_id="1398">Althania</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="HalabTodayTV.sy" site_id="1#33#Halab Today TV">Halab Today TV</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="SyriaTV.sy" site_id="4141">Syria TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlIttihadTV.lb" site_id="1#33#Al Ittihad TV">Al Ittihad TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlJadeed.lb" site_id="1216">Al Jadeed</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="AlManar.lb" site_id="1321">Al-Manar</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="AlMayadeenTV.lb" site_id="1#38#الميادين">Al Mayadeen TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="LanaTV.lb" site_id="1313">Lana TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="LBCInternational.lb" site_id="1168">LBC International</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="NourAlKoddass.lb" site_id="1#33#Nour Koddass">Nour Al Koddass</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="OTV.lb" site_id="1285">OTV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="FalastiniTV.ps" site_id="1#33#Falastini TV">Falastini TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="PalestineToday.ps" site_id="1#33#Palestine Today">Palestine Today</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AghapyTV.eg" site_id="1#33#Aghapy TV">Aghapy TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlGhadTV.eg" site_id="1#33#Al Ghad">Al Ghad TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="KoogiTV.eg" site_id="1#33#Koogi TV">Koogi TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="Mazzika.eg" site_id="1#33#Mazzika">Mazzika</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBC1Egypt.eg" site_id="387248">MBC 1 Egypt</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCMasr2.eg" site_id="1278">MBC Masr 2</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="MBCMasr.eg" site_id="1239">MBC Masr</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="NileDrama.eg" site_id="1156">Nile Drama</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="SudanTV.sd" site_id="1#38#السودان تي في">Sudan TV</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="ElWatania1.tn" site_id="1308">El Watania 1</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="ElWatania2.tn" site_id="1334">El Watania 2</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="EchoroukNews.dz" site_id="1#38#الشروق الإخبارية">Echorouk News</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="EchoroukTV.dz" site_id="1315">Echorouk TV</channel>
+  <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="ElBiladTV.dz" site_id="90527">El Bilad TV</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="EnnaharTV.dz" site_id="1#38#النهار تي في">Ennahar TV</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="TV2.dz" site_id="1#38#الجزائر تي في">TV2</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="2M.ma" site_id="1#38#2M وطني">2M</channel>
+  <channel site="elcinema.com" lang="ar" xmltv_id="2MMonde.ma" site_id="1353">2M Monde</channel>
+  <channel site="sat.tv" lang="ar" xmltv_id="Arryadia.ma" site_id="1#49#الرياضية">Arryadia</channel>
+  <channel site="chada.ma" lang="fr" xmltv_id="ChadaTV.ma" site_id="1">Chada TV</channel>
+  <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="Medi1TVAfrique.ma" site_id="90242">Medi1TV Afrique</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="CGTNArabic.cn" site_id="1#33#CGTN Arabic">CGTN Arabic</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="Sat7Arabic.cy" site_id="1#33#Sat-7 Arabic">Sat 7 Arabic</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="Sat7Kids.cy" site_id="1#33#Sat-7 Kids">Sat 7 Kids</channel>
+  <channel site="teleboy.ch" lang="ar" xmltv_id="DW.de" site_id="427">DW</channel>
+  <channel site="i24news.tv" lang="ar" xmltv_id="i24NEWSArabic.il" site_id="ar">i24NEWS Arabic</channel>
+  <channel site="freetv.tv" lang="ar" xmltv_id="Makan33.il" site_id="3371021">Makan 33</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AsilTV.ir" site_id="1#33#Asil TV">Asil TV</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="RTArabic.ru" site_id="9396">RT Arabic</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRTArabi.tr" site_id="262">TRT Arabi</channel>
+  <channel site="osn.com" lang="ar" xmltv_id="BBCArabic.uk" site_id="9099">BBC Arabic</channel>
+  <channel site="melita.com" lang="en" xmltv_id="DisneyChannelEMEA.uk" site_id="3e2db904-efad-4904-ab64-7d1ddabb251f">Disney Channel EMEA</channel>
+  <channel site="sky.com" lang="en" xmltv_id="TakbeerTV.uk" site_id="GB#4408">Takbeer TV</channel>
+  <channel site="sat.tv" lang="en" xmltv_id="AlHorreyaTV.us" site_id="1#33#Al Horreya TV">Al Horreya TV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="BabyFirst.us" site_id="babyfirst_tv">BabyFirst</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBC1USA.us" site_id="816764">MBC 1 USA</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBC3USA.us" site_id="816771">MBC 3 USA</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBCDramaUSA.us" site_id="816781">MBC Drama USA</channel>
+  <channel site="shahid.mbc.net" lang="ar" xmltv_id="MBCMasrUSA.us" site_id="816776">MBC Masr USA</channel>
+</channels>

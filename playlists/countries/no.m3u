@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="عام",NRK1 HD
+http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 tvg-id="TVOstfold.no" tvg-name="TV Ostfold" tvg-logo="https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png" group-title="عام",TV Ostfold FHD
+https://streamnorge.com:8088/hls/tvo.m3u8
+#EXTINF:-1 tvg-id="Eurosport.no" tvg-name="Eurosport" tvg-logo="https://i.imgur.com/zrvkTRL.png" group-title="رياضة",Eurosport FHD
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
+#EXTINF:-1 tvg-id="CanalMotor.no" tvg-name="Canal Motor" tvg-logo="https://i.imgur.com/nCAt3QN.png" group-title="سيارات",Canal Motor FHD
+https://digicom.hls.iptvdc.com/canalmotor/index.m3u8

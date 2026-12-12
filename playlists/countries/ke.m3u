@@ -1,0 +1,17 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="InooroTV.ke" tvg-name="Inooro TV" tvg-logo="https://i.imgur.com/5qFJtmo.png" group-title="عام",Inooro TV FHD
+https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
+#EXTINF:-1 tvg-id="K24.ke" tvg-name="K24" tvg-logo="https://i.imgur.com/SUjo6Bm.png" group-title="عام",K24 FHD
+https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
+#EXTINF:-1 tvg-id="KamemeTV.ke" tvg-name="Kameme TV" tvg-logo="https://i.imgur.com/z0yttDX.png" group-title="عام",Kameme TV HD
+https://kamemetv.co.ke/hls/ktv.m3u8
+#EXTINF:-1 tvg-id="MERUTV.ke" tvg-name="MERU TV" tvg-logo="https://i.imgur.com/EPmWNfz.jpg" group-title="عام",MERU TV HD
+https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
+#EXTINF:-1 tvg-id="AkiliKids.ke" tvg-name="Akili Kids!" tvg-logo="https://i.imgur.com/xFm2co6.png" group-title="أطفال",Akili Kids! HD
+https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MorningCloudTV.ke" tvg-name="Morning Cloud TV" tvg-logo="https://i.imgur.com/Lxfd2ip.png" group-title="ديني",Morning Cloud TV HD
+https://livecdn.live247stream.com/mc/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="YOUNIBMediaTV.ke" tvg-name="YOUNIB Media TV" tvg-logo="https://i.imgur.com/LtiPOYG.jpg" group-title="ديني",YOUNIB Media TV HD
+https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
+#EXTINF:-1 tvg-id="PPPTV.ke" tvg-name="PPP TV" tvg-logo="https://i.imgur.com/m0Qdisc.png" group-title="منوعات",PPP TV HD
+https://video.pppfan.com/hls/master.m3u8

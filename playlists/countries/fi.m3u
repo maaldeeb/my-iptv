@@ -1,0 +1,57 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="Eveo.fi" tvg-name="Eveo" tvg-logo="https://i.imgur.com/fFIq7tY.png" group-title="عام",Eveo HD
+https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Kutonen.fi" tvg-name="Kutonen" tvg-logo="https://i.imgur.com/4giVyxb.png" group-title="عام",Kutonen HD
+https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://i.imgur.com/C5rQbBM.png" group-title="عام",MTV3 HD
+https://live-fi.tvkaista.net/mtv3/live.m3u8
+#EXTINF:-1 tvg-id="NarTV.fi" tvg-name="Nar-TV" tvg-logo="https://i.imgur.com/Ht5yePq.png" group-title="عام",Nar-TV
+https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://i.imgur.com/BFbCyfY.png" group-title="عام",Nelonen HD
+https://live-fi.tvkaista.net/nelonen/live.m3u8
+#EXTINF:-1 tvg-id="OnniTV.fi" tvg-name="Onni TV" tvg-logo="https://i.imgur.com/Vba4jUk.png" group-title="عام",Onni TV HD
+https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVUutiset.fi" tvg-name="MTV Uutiset" tvg-logo="https://i.imgur.com/IyB6mIb.png" group-title="أخبار",MTV Uutiset HD
+https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
+#EXTINF:-1 tvg-id="NopolaNews.fi" tvg-name="Nopola News" tvg-logo="https://i.imgur.com/vDoQaGl.png" group-title="أخبار",Nopola News FHD
+https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Hero.fi" tvg-name="Hero" tvg-logo="https://i.imgur.com/4t5JQLY.png" group-title="أفلام",Hero HD
+https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="HimlenTV7.fi" tvg-name="Himlen TV7" tvg-logo="https://i.imgur.com/k8a7KNn.png" group-title="ديني",Himlen TV7 FHD
+https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="IRRTV.fi" tvg-name="IRR-TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png" group-title="ديني",IRR-TV
+https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
+#EXTINF:-1 tvg-id="TaevasTV7.fi" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" group-title="ديني",Taevas TV7 FHD
+https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TaivasTV7.fi" tvg-name="Taivas TV7" tvg-logo="https://i.imgur.com/JyJNiXy.png" group-title="ديني",Taivas TV7 FHD
+https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Jim.fi" tvg-name="Jim" tvg-logo="https://i.imgur.com/PkMgY0K.png" group-title="ترفيه",Jim HD
+https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://i.imgur.com/k6NsXBj.png" group-title="ترفيه",Liv HD
+https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="MTVAva.fi" tvg-name="MTV Ava" tvg-logo="https://i.imgur.com/WxNCiAk.png" group-title="ترفيه",MTV Ava HD
+https://live-fi.tvkaista.net/ava/live.m3u8
+#EXTINF:-1 tvg-id="JRTVJarviradio.fi" tvg-name="JRTV Jarviradio" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" group-title="موسيقى",JRTV Jarviradio FHD
+https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
+#EXTINF:-1 tvg-id="NavahangTV.fi" tvg-name="Navahang TV" tvg-logo="https://i.imgur.com/YteKXJy.png" group-title="موسيقى",Navahang TV FHD
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KotiTV.fi" tvg-name="KotiTV" tvg-logo="https://i.imgur.com/HzILf2H.png" group-title="ثقافة",KotiTV HD
+https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
+#EXTINF:-1 tvg-id="AVA.fi" tvg-name="AVA" tvg-logo="https://i.imgur.com/rtyJVgB.png" group-title="منوعات",AVA HD
+https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="MTVSub.fi" tvg-name="MTV Sub" tvg-logo="https://i.imgur.com/rmV8LO1.png" group-title="منوعات",MTV Sub HD
+https://live-fi.tvkaista.net/sub/live.m3u8
+#EXTINF:-1 tvg-id="STARChannel.fi" tvg-name="STAR Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="منوعات",STAR Channel HD
+https://live-fi.tvkaista.net/star-channel/live.m3u8
+#EXTINF:-1 tvg-id="Sub.fi" tvg-name="Sub" tvg-logo="https://i.imgur.com/VRCuxQt.png" group-title="منوعات",Sub HD
+https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="TLCFinland.fi" tvg-name="TLC Finland" tvg-logo="https://i.imgur.com/0d5hP3A.png" group-title="منوعات",TLC Finland HD
+https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="TV5.fi" tvg-name="TV5" tvg-logo="https://i.imgur.com/MoukyGs.png" group-title="منوعات",TV5 HD
+https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="YleTeemaFem.fi" tvg-name="Yle Teema & Fem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" group-title="منوعات",Yle Teema & Fem FHD
+https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
+#EXTINF:-1 tvg-id="YleTV1.fi" tvg-name="Yle TV1" tvg-logo="https://i.imgur.com/6yXZwUL.png" group-title="منوعات",Yle TV1 FHD
+https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi" tvg-name="Yle TV2" tvg-logo="https://i.imgur.com/4xkc6PL.png" group-title="منوعات",Yle TV2 FHD
+https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8

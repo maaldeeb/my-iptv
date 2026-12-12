@@ -1,0 +1,80 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="IRINN.ir" tvg-name="IRINN" tvg-logo="https://i.imgur.com/8tzsC9h.png" group-title="أخبار",IRINN
+http://185.9.2.18/chid_926/index.m3u8
+#EXTINF:-1 tvg-id="MihanTV.ir" tvg-name="Mihan TV" tvg-logo="https://i.imgur.com/XEMsM7w.png" group-title="أخبار",Mihan TV HD
+https://iptv.mihantv.com/mihantv/playlist.m3u8
+#EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" http-referrer="https://odysee.com/" group-title="أخبار",Press TV HD
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
+#EXTINF:-1 tvg-id="AfraFilm.ir" tvg-name="Afra Film" group-title="أفلام",Afra Film HD
+https://afrafhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BravoFarsiTV.ir" tvg-name="Bravo Farsi TV" tvg-logo="https://i.ibb.co/yynxRTS/Bravo-Farsi.jpg" group-title="أفلام",Bravo Farsi TV HD
+https://bravoohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="CafeFilm.ir" tvg-name="Cafe Film" group-title="أفلام",Cafe Film HD
+https://cafefhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="GoldStar.ir" tvg-name="Gold Star" group-title="أفلام",Gold Star HD
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MetaFilmTV.ir" tvg-name="Meta Film TV" group-title="أفلام",Meta Film TV HD
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NewFlix.ir" tvg-name="NewFlix" group-title="أفلام",NewFlix HD
+https://newfhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SL1.ir" tvg-name="SL 1" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" group-title="أفلام",SL 1 HD
+https://slonehls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SL2.ir" tvg-name="SL 2" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="أفلام",SL 2 HD
+https://sltwohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AVASeries.ir" tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" group-title="مسلسلات",AVA Series HD
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlWilayah.ir" tvg-name="Al Wilayah" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="ديني",Al Wilayah HD
+https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+#EXTINF:-1 tvg-id="AssiratTV.ir" tvg-name="Assirat TV" tvg-logo="https://i.imgur.com/ps4Gtj0.png" group-title="ديني",Assirat TV FHD
+https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
+#EXTINF:-1 tvg-id="IranJewishTV.ir" tvg-name="Iran Jewish TV" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" group-title="ديني",Iran Jewish TV HD
+http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
+#EXTINF:-1 tvg-id="PayvandTV.ir" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/o2Ww77N.png" group-title="ديني",Payvand TV HD
+https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+#EXTINF:-1 tvg-id="RasoulallahTv.ir" tvg-name="RasoulallahTv" tvg-logo="https://i.imgur.com/Jh5ADee.png" group-title="ديني",RasoulallahTv FHD
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+#EXTINF:-1 tvg-id="WiseHumanTv.ir" tvg-name="WiseHumanTv" tvg-logo="https://i.imgur.com/BT7EtfB.png" group-title="ديني",WiseHumanTv FHD
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
+#EXTINF:-1 tvg-id="EPlanetTV.ir" tvg-name="EPlanet TV" group-title="وثائقي",EPlanet TV FHD
+https://eplhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="247BoxTV.ir" tvg-name="247 Box TV" tvg-logo="https://i.imgur.com/t5AUthL.png" group-title="ترفيه",247 Box TV HD
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="FX2.ir" tvg-name="FX 2" group-title="ترفيه",FX 2 HD
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="OXIRTV.ir" tvg-name="OXIR TV" tvg-logo="https://i.imgur.com/MGMhUDx.png" group-title="ترفيه",OXIR TV HD
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TVITN.ir" tvg-name="TV ITN" tvg-logo="https://i.imgur.com/U4sKHWy.png" group-title="ترفيه",TV ITN HD
+https://itnhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="YourTimeTV.ir" tvg-name="YourTime TV" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="ترفيه",YourTime TV FHD
+https://live.yourtime.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AFNTV.ir" tvg-name="AFN TV" tvg-logo="https://i.imgur.com/LctanF8.png" group-title="موسيقى",AFN TV HD
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+#EXTINF:-1 tvg-id="T2TV.ir" tvg-name="T2 TV" tvg-logo="https://i.imgur.com/Wu8MBb7.png" group-title="موسيقى",T2 TV HD
+https://t2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir" tvg-name="AVA Family" group-title="عائلي",AVA Family FHD
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ClassicTV.ir" tvg-name="Classic TV" group-title="كلاسيكي",Classic TV HD
+https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AlalamNewsChannel.ir" tvg-name="Al-Alam News Network" tvg-logo="https://i.imgur.com/UbD0Ndr.png" group-title="منوعات",Al-Alam News Network
+https://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-id="AraxTV.ir" tvg-name="Arax TV" group-title="منوعات",Arax TV HD
+https://araxhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ArkoTV.ir" tvg-name="Arko TV" group-title="منوعات",Arko TV HD
+https://arkhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ArvanTV.ir" tvg-name="Arvan TV" group-title="منوعات",Arvan TV HD
+https://arvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AsilTV.ir" tvg-name="Asil TV" tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="منوعات",Asil TV
+https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1 tvg-id="AtrinaTV.ir" tvg-name="Atrina TV" group-title="منوعات",Atrina TV
+https://atrihls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DatisTV.ir" tvg-name="Datis TV" group-title="منوعات",Datis TV
+https://ronhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DejTV.ir" tvg-name="Dej TV" group-title="منوعات",Dej TV HD
+https://rdejhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KhalijTV.ir" tvg-name="Khalij TV" group-title="منوعات",Khalij TV
+https://khalijhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TBNNejatTV.ir" tvg-name="TBN Nejat TV" tvg-logo="https://i.imgur.com/e4WffQA.png" group-title="منوعات",TBN Nejat TV HD
+https://hls.nejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ZedTV.ir" tvg-name="Zed TV" group-title="منوعات",Zed TV HD
+https://zedhls.wns.live/hls/stream.m3u8

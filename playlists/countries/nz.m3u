@@ -1,0 +1,15 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="Firstlight.nz" tvg-name="Firstlight" tvg-logo="https://i.imgur.com/gtDROeT.png" group-title="ديني",Firstlight
+https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HGTV.nz" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="أسلوب حياة",HGTV FHD
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 tvg-id="ParliamentTV.nz" tvg-name="Parliament TV" tvg-logo="https://i.imgur.com/2aHW4q7.png" group-title="برلماني",Parliament TV FHD
+https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+#EXTINF:-1 tvg-id="KordiaTV.nz" tvg-name="Kordia TV" tvg-logo="https://i.imgur.com/BQ0qWzX.png" group-title="منوعات",Kordia TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+#EXTINF:-1 tvg-id="TeReo.nz" tvg-name="Te Reo" tvg-logo="https://i.imgur.com/3CNvYUN.png" group-title="منوعات",Te Reo FHD
+https://i.mjh.nz/.r/te-reo.m3u8
+#EXTINF:-1 tvg-id="WairarapaTV.nz" tvg-name="Wairarapa TV" tvg-logo="https://i.imgur.com/xm4KBwE.png" group-title="منوعات",Wairarapa TV FHD
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
+#EXTINF:-1 tvg-id="WhakaataMaori.nz" tvg-name="Whakaata Maori" tvg-logo="https://i.imgur.com/oT3PrHZ.png" group-title="منوعات",Whakaata Maori FHD
+https://i.mjh.nz/.r/maori-tv.m3u8
