@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="Badakhshon.tj" tvg-name="Badakhshon" tvg-logo="https://i.imgur.com/iK6AmkZ.png" group-title="عام",Badakhshon
+http://185.121.1.163:8083/Badakhshon/index.m3u8
+#EXTINF:-1 tvg-id="DushanbeHD.tj" tvg-name="Dushanbe HD" tvg-logo="https://i.imgur.com/WWPIziG.png" group-title="عام",Dushanbe HD FHD
+http://185.121.1.163:8083/DushanbeHD/index.m3u8
+#EXTINF:-1 tvg-id="Futbol.tj" tvg-name="Futbol" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="رياضة",Futbol FHD
+http://185.121.1.163:8083/FootballHD/index.m3u8

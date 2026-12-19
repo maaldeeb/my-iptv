@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="CaviTV.gn" tvg-name="Cavi TV" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="عام",Cavi TV HD
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-id="GMDTV.gn" tvg-name="GMD TV" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="عام",GMD TV HD
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn" tvg-name="Kaback TV" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="عام",Kaback TV HD
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:-1 tvg-id="KalacTV.gn" tvg-name="Kalac TV" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="عام",Kalac TV FHD
+https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn" tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="أخبار",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-name="IBM Soul TV" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="أفلام",IBM Soul TV
+https://playtv4k.live/live/ibmsoultv/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" tvg-logo="https://i.imgur.com/QpWjbMq.png" group-title="عام",SSBC TV FHD
+http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
