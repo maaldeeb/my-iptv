@@ -1,0 +1,19 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="عام",Attessia TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="عام",El Watania 1 HD
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="El Watania 2" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="عام",El Watania 2 HD
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-name="Elhiwar Ettounsi TV" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="عام",Elhiwar Ettounsi TV HD
+http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
+#EXTINF:-1 tvg-id="HannibalTV.tn" tvg-name="Hannibal TV" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="عام",Hannibal TV HD
+http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
+#EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-name="Telvza TV" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="عام",Telvza TV HD
+http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="عام",Tunisna TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+#EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" tvg-logo="https://tv.elyssatv.com/logo.png" group-title="أخبار",Elyssa TV FHD
+https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-name="Mosaique FM" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="موسيقى",Mosaique FM FHD
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR

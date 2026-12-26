@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="RTNBTV.bi" tvg-name="RTNB TV" tvg-logo="https://i.imgur.com/xfR5P9F.png" group-title="عام",RTNB TV
+https://tv1-stream.rtnb.bi/hls/master.m3u8
+#EXTINF:-1 tvg-id="BujaTV.bi" tvg-name="Buja TV" tvg-logo="https://i.imgur.com/uUTyqNO.png" group-title="ترفيه",Buja TV HD
+https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-name="RTNB Divertissement" tvg-logo="https://i.imgur.com/vNCVLuO.png" group-title="ترفيه",RTNB Divertissement
+https://tv2-stream.rtnb.bi/hls/master.m3u8

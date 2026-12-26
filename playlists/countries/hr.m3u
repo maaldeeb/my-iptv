@@ -1,0 +1,25 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="DiadoraTV.hr" tvg-name="Diadora TV" tvg-logo="https://i.imgur.com/qZzsASl.png" group-title="عام",Diadora TV HD
+https://diadoratv.stream/live/diadora/playlist.m3u8
+#EXTINF:-1 tvg-id="LibertasTV.hr" tvg-name="Libertas TV" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="عام",Libertas TV FHD
+https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
+#EXTINF:-1 tvg-id="SBTV.hr" tvg-name="SBTV" tvg-logo="https://i.imgur.com/MIampxZ.png" group-title="عام",SBTV HD
+https://live.leveex.hr/hls/live.m3u8
+#EXTINF:-1 tvg-id="STV.hr" tvg-name="STV" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="عام",STV HD
+http://89.201.163.244:8080/hls/hdmi.m3u8
+#EXTINF:-1 tvg-id="TVJadran.hr" tvg-name="TV Jadran" tvg-logo="https://i.imgur.com/UWMHnOG.png" group-title="أخبار",TV Jadran HD
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:-1 tvg-id="PlavaVinkovacka.hr" tvg-name="Plava Vinkovacka" tvg-logo="https://i.imgur.com/WJJNtQ3.jpg" group-title="ترفيه",Plava Vinkovacka FHD
+https://edge2.livebroadcastsolutions.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TVNova.hr" tvg-name="TV Nova" tvg-logo="https://i.imgur.com/gFjJ7YB.png" group-title="ترفيه",TV Nova HD
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8
+#EXTINF:-1 tvg-id="CMCTV.hr" tvg-name="CMC TV" tvg-logo="https://i.imgur.com/FCb7Ag2.png" group-title="موسيقى",CMC TV FHD
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 tvg-id="KlapeiTambureTV.hr" tvg-name="Klape i Tambure TV" tvg-logo="https://i.imgur.com/sKj3dgc.png" group-title="موسيقى",Klape i Tambure TV FHD
+https://stream.cmctv.hr:49998/kit/live.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr" tvg-name="Shift TV" tvg-logo="https://i.imgur.com/mudXVT8.png" group-title="سيارات",Shift TV FHD
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1 tvg-id="OSTV.hr" tvg-name="Osječka televizija (OSTV)" tvg-logo="https://i.imgur.com/o9JgEyG.png" group-title="منوعات",Osječka televizija (OSTV) HD
+https://live.osjecka.com/live/index.m3u8
+#EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr" tvg-name="Radio Televizija Banovina" tvg-logo="https://i.imgur.com/gCFgC5D.png" group-title="منوعات",Radio Televizija Banovina HD
+https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=

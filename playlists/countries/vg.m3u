@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="CBNTV.vg" tvg-name="CBN TV" tvg-logo="https://i.imgur.com/SHBAblV.png" group-title="عام",CBN TV HD
+https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
+#EXTINF:-1 tvg-id="CBNGospel.vg" tvg-name="CBN Gospel" tvg-logo="https://i.imgur.com/SHBAblV.png" group-title="ديني",CBN Gospel HD
+https://59d39900ebfb8.streamlock.net/ccbn/ccbn/playlist.m3u8

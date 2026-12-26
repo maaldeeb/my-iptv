@@ -1,0 +1,124 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="CanalSur.ec" tvg-name="Canal Sur" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" group-title="عام",Canal Sur FHD
+https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="عام",Ecuador TV FHD
+https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="Ecuavisa" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="عام",Ecuavisa FHD
+http://186.33.57.100:8000/play/a2cl/index.m3u8
+#EXTINF:-1 tvg-id="Gamavision.ec" tvg-name="Gamavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" group-title="عام",Gamavision
+http://181.78.211.244:8000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-id="HechosEcuador.ec" tvg-name="Hechos Ecuador" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="عام",Hechos Ecuador HD
+https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
+#EXTINF:-1 tvg-id="MajestadTelevision.ec" tvg-name="Majestad Television" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="عام",Majestad Television HD
+https://revo2.discovr.now/majestadtv.m3u8
+#EXTINF:-1 tvg-id="MarcaTV.ec" tvg-name="Marca TV" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="عام",Marca TV FHD
+http://200.7.219.221:8088/live/livetv/index.m3u8
+#EXTINF:-1 tvg-id="MaxivisionCanal8.ec" tvg-name="Maxivision Canal 8" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" group-title="عام",Maxivision Canal 8 FHD
+http://181.119.97.124:8080/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="MileniumTvi.ec" tvg-name="Milenium Tvi" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg" group-title="عام",Milenium Tvi FHD
+https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
+#EXTINF:-1 tvg-id="Nortvision.ec" tvg-name="Nortvision" tvg-logo="https://i.imgur.com/MLzcPgT.jpg" group-title="عام",Nortvision HD
+https://server.asilivehd.com/live/nortvisi.m3u8
+#EXTINF:-1 tvg-id="NukaTV.ec" tvg-name="Nuka TV" tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="عام",Nuka TV HD
+https://cloudvideo.servers10.com:8081/8118/index.m3u8
+#EXTINF:-1 tvg-id="OromarTVPlus.ec" tvg-name="Oromar TV+" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="عام",Oromar TV+ FHD
+https://stream.oromar.tv/hls/camriva/index.m3u8
+#EXTINF:-1 tvg-id="PuruwaTV.ec" tvg-name="Puruwa TV" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="عام",Puruwa TV HD
+https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec" tvg-name="Radio America Estereo Guayaquil" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="عام",Radio America Estereo Guayaquil
+https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec" tvg-name="Radio America Estereo Ibarra" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="عام",Radio America Estereo Ibarra HD
+https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec" tvg-name="Radio America Estereo Quito" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="عام",Radio America Estereo Quito HD
+https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec" tvg-name="Radio America Estereo Tulcan" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="عام",Radio America Estereo Tulcan
+https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
+#EXTINF:-1 tvg-id="RedTVEVentanas.ec" tvg-name="Red TVE Ventanas" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="عام",Red TVE Ventanas
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+#EXTINF:-1 tvg-id="REYTVCanal39.ec" tvg-name="REY TV Canal 39" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg" group-title="عام",REY TV Canal 39 HD
+https://cloudvideo.servers10.com:8081/8064/index.m3u8
+#EXTINF:-1 tvg-id="RTRTV.ec" tvg-name="RTRTV" tvg-logo="https://i.imgur.com/dvP2yqB.png" group-title="عام",RTRTV FHD
+https://tv3ecuador.site/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="عام",RTS
+http://186.33.57.100:8000/play/a19l/index.m3u8
+#EXTINF:-1 tvg-id="RTV.ec" tvg-name="RTV" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="عام",RTV FHD
+https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
+#EXTINF:-1 tvg-id="Sonovision.ec" tvg-name="Sonovision" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="عام",Sonovision
+https://tv.miasonovision.ec/sonovision/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="عام",TC Television
+http://186.33.57.100:8000/play/a2bd/index.m3u8
+#EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="عام",Teleamazonas FHD
+http://45.224.97.181:9999/Teleamazonas/index.m3u8
+#EXTINF:-1 tvg-id="TVColorCanal36.ec" tvg-name="TV Color Canal 36" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="عام",TV Color Canal 36 HD
+https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
+#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="https://i.imgur.com/k6h5Cz2.png" group-title="عام",TVC
+http://186.33.57.100:8000/play/a19k/index.m3u8
+#EXTINF:-1 tvg-id="TvOro.ec" tvg-name="TvOro" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" group-title="عام",TvOro HD
+http://45.187.0.19:9090/tvusa/index.m3u8
+#EXTINF:-1 tvg-id="WuanPlus.ec" tvg-name="Wuan+" tvg-logo="https://i.imgur.com/pJNx1za.png" group-title="عام",Wuan+ HD
+https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
+#EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="أخبار",Ecotel TV HD
+https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+#EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="أخبار",RTU
+http://186.33.57.100:8000/play/a22c/index.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Futbol" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="رياضة",El Canal del Futbol
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 tvg-id="Asomavision.ec" tvg-name="Asomavision" tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="ديني",Asomavision HD
+https://asomatv.cloud-ip.cc/livestream/stream.m3u8
+#EXTINF:-1 tvg-id="IeanJesusEcuador.ec" tvg-name="IeanJesus Ecuador" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="ديني",IeanJesus Ecuador HD
+https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVUniversalEcuador.ec" tvg-name="TV Universal Ecuador" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="ديني",TV Universal Ecuador HD
+https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
+#EXTINF:-1 tvg-id="BacanTeVeo.ec" tvg-name="Bacan Te Veo" tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="ترفيه",Bacan Te Veo
+https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
+#EXTINF:-1 tvg-id="GaviotaTV.ec" tvg-name="Gaviota TV" tvg-logo="https://i.imgur.com/1vlZA6O.png" group-title="ترفيه",Gaviota TV FHD
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
+#EXTINF:-1 tvg-id="LatacungaTV.ec" tvg-name="LatacungaTV" tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="ترفيه",LatacungaTV HD
+https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-name="MakroDigital Television" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" http-referrer="https://makrodigitaltelevision.com" group-title="ترفيه",MakroDigital Television HD
+#EXTVLCOPT:http-referrer=https://makrodigitaltelevision.com
+https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8
+#EXTINF:-1 tvg-id="MelRadioTV.ec" tvg-name="Mel Radio TV" tvg-logo="https://i.imgur.com/uu8Clh2.png" group-title="ترفيه",Mel Radio TV HD
+https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-name="Radio La Nueva 97.7 FM Tulcan" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="ترفيه",Radio La Nueva 97.7 FM Tulcan FHD
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec" tvg-name="Ecua Stereo Radio TV" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="موسيقى",Ecua Stereo Radio TV HD
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec" tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="موسيقى",El Sol Network TV FHD
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
+#EXTINF:-1 tvg-id="InfinitaTV.ec" tvg-name="Infinita TV" tvg-logo="https://i.imgur.com/1nHxdkR.png" group-title="موسيقى",Infinita TV FHD
+https://s2.tvdatta.com:3753/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="LaPerlaRadioTV.ec" tvg-name="La Perla Radio TV" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="موسيقى",La Perla Radio TV HD
+https://eu1.servers10.com:8081/8068/index.m3u8
+#EXTINF:-1 tvg-id="MetropoliMediosTV.ec" tvg-name="Metropoli Medios TV" tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="موسيقى",Metropoli Medios TV HD
+https://eu1.servers10.com:8081/8214/index.m3u8
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec" tvg-name="Radio Alegria 98.5 FM" tvg-logo="https://i.imgur.com/N00aS3x.png" group-title="موسيقى",Radio Alegria 98.5 FM
+https://video.compuwebecuador.com:3844/stream/play.m3u8
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec" tvg-name="Radio Bonita 106.7 FM La Mana" tvg-logo="https://i.imgur.com/IvZtqyz.png" group-title="موسيقى",Radio Bonita 106.7 FM La Mana
+https://cloudvideo.servers10.com:8081/8154/index.m3u8
+#EXTINF:-1 tvg-id="RadioCuencaEstereo.ec" tvg-name="Radio Cuenca Estereo" tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="موسيقى",Radio Cuenca Estereo
+https://eu1.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec" tvg-name="Radio FM Mundo Quito" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="موسيقى",Radio FM Mundo Quito FHD
+https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioOnlineEC.ec" tvg-name="Radio Online EC" tvg-logo="https://i.imgur.com/mZUtvkW.png" group-title="موسيقى",Radio Online EC HD
+https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec" tvg-name="Radio Punto Rojo 89.7 FM Guayaquil" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="موسيقى",Radio Punto Rojo 89.7 FM Guayaquil FHD
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec" tvg-name="Radio Rocafuerte TV" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="موسيقى",Radio Rocafuerte TV FHD
+https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
+#EXTINF:-1 tvg-id="VosyTV.ec" tvg-name="Vos y TV" tvg-logo="https://i.imgur.com/294FDCB.png" group-title="موسيقى",Vos y TV HD
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CiracuTV.ec" tvg-name="Ciracu TV" tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="ثقافة",Ciracu TV HD
+https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
+#EXTINF:-1 tvg-id="EducaTV.ec" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/lY9Bx2u.png" group-title="تعليم",Educa TV HD
+https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec" tvg-name="UCSG TV" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="تعليم",UCSG TV FHD
+https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-id="TVLegislativa.ec" tvg-name="TV Legislativa" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="برلماني",TV Legislativa
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec" tvg-name="Radio Antena Uno Cuenca" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="منوعات",Radio Antena Uno Cuenca
+https://tvdatta.com:3578/live/antenaunolive.m3u8
+#EXTINF:-1 tvg-id="SonoOndaTV.ec" tvg-name="Sono Onda TV" tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="منوعات",Sono Onda TV HD
+https://live.obslivestream.com/sonoondatv/index.m3u8
+#EXTINF:-1 tvg-id="UnsionTV.ec" tvg-name="Unsion TV" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="منوعات",Unsion TV FHD
+http://provedores.unsion.tv:8081/srt/1/playlist.m3u8

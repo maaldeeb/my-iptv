@@ -1,0 +1,17 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="AdenTV.ye" tvg-name="Aden TV" tvg-logo="https://i.imgur.com/ut3fI8D.png" group-title="عام",Aden TV FHD
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye" tvg-name="AIC TV" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="عام",AIC TV
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 tvg-id="AlMasirah.ye" tvg-name="Al Masirah" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="أخبار",Al Masirah FHD
+https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye" tvg-name="Al Masirah Mubacher" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="أخبار",Al Masirah Mubacher HD
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-name="Al-Sahat TV" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="ديني",Al-Sahat TV
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1 tvg-id="YemenShababChannel.ye" tvg-name="Yemen Shabab Channel" tvg-logo="https://i.imgur.com/H5Oi2NS.png" group-title="ثقافة",Yemen Shabab Channel
+http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
+#EXTINF:-1 tvg-id="AlHawyah.ye" tvg-name="Al-Hawyah" tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="منوعات",Al-Hawyah
+http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
+#EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-name="Yemen Today TV" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="منوعات",Yemen Today TV
+https://video.yementdy.tv/hls/yementoday.m3u8

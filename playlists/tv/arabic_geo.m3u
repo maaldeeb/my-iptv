@@ -1,0 +1,29 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="MBCLoud.sa" tvg-name="MBC Loud" tvg-logo="https://i.imgur.com/mptwwLs.png" group-title="قد تعمل من السعودية | 🇸🇦 السعودية",MBC Loud
+https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
+#EXTINF:-1 tvg-id="AlAanTV.ae" tvg-name="Al Aan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/Al_Aan_TV_new_Logo.png" group-title="قد تعمل من السعودية | 🇦🇪 الإمارات",Al Aan TV
+https://shls-live-ak.akamaized.net/out/v1/dfbdea4c1bf149629764e58c6ff314c8/index.m3u8
+#EXTINF:-1 tvg-id="FujairahTV.ae" tvg-name="Fujairah TV" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="قد تعمل من السعودية | 🇦🇪 الإمارات",Fujairah TV HD
+https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SharjahSports.ae" tvg-name="Sharjah Sports" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="قد تعمل من السعودية | 🇦🇪 الإمارات",Sharjah Sports FHD
+https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KTVAlQurain.kw" tvg-name="KTV Al Qurain" tvg-logo="https://i.imgur.com/naVEZtj.png" group-title="قد تعمل من السعودية | 🇰🇼 الكويت",KTV Al Qurain FHD
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVArabe.kw" tvg-name="KTV Arabe" tvg-logo="https://i.imgur.com/jg3VAxO.png" group-title="قد تعمل من السعودية | 🇰🇼 الكويت",KTV Arabe FHD
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVEthraa.kw" tvg-name="KTV Ethraa" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="قد تعمل من السعودية | 🇰🇼 الكويت",KTV Ethraa FHD
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVSport.kw" tvg-name="KTV Sport" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="قد تعمل من السعودية | 🇰🇼 الكويت",KTV Sport FHD
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVSportPlus.kw" tvg-name="KTV Sport Plus" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="قد تعمل من السعودية | 🇰🇼 الكويت",KTV Sport Plus FHD
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="Al Jazeera Documentary" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="قد تعمل من السعودية | 🇶🇦 قطر",Al Jazeera Documentary FHD
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al-Iraqiya" tvg-logo="https://i.imgur.com/imdV6kL.png" group-title="قد تعمل من السعودية | 🇮🇶 العراق",Al-Iraqiya
+https://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleLiban.lb" tvg-name="Tele Liban" tvg-logo="https://i.imgur.com/5VPYxJi.png" group-title="قد تعمل من السعودية | 🇱🇧 لبنان",Tele Liban HD
+https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
+#EXTINF:-1 tvg-id="KolalnasTV.ps" tvg-name="Kolalnas TV" tvg-logo="https://i.imgur.com/OyMxcRG.png" group-title="قد تعمل من السعودية | 🇵🇸 فلسطين",Kolalnas TV
+https://htvint.mada.ps/kolalnas/index.m3u8
+#EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="قد تعمل من السعودية | 🇪🇬 مصر",NogoumFMTV
+https://nogoumtv.nrpstream.com/hls/stream.m3u8
