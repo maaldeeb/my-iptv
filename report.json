@@ -1,0 +1,40 @@
+{
+  "updated_utc": "2027-01-02T18:30:35+00:00",
+  "candidate_streams": 17211,
+  "checked": {
+    "dead": 4647,
+    "ok": 11281,
+    "geo": 1273
+  },
+  "channels_working": 7340,
+  "arabic_working": 350,
+  "world_working": 6990,
+  "arabic_geo_blocked": 19,
+  "playlists": {
+    "arabic_by_category": 350,
+    "arabic_by_country": 350,
+    "all": 7340,
+    "world_by_country": 6990,
+    "category_sports": 267,
+    "category_movies": 467,
+    "category_series": 131,
+    "category_kids": 250,
+    "category_news": 812,
+    "category_documentary": 114,
+    "category_religious": 623,
+    "tv_arabic_by_category": 330,
+    "tv_arabic_by_country": 330,
+    "tv_all": 6745,
+    "tv_world_by_country": 6415,
+    "tv_category_sports": 243,
+    "tv_category_movies": 414,
+    "tv_category_series": 124,
+    "tv_category_kids": 215,
+    "tv_category_news": 747,
+    "tv_category_documentary": 86,
+    "tv_category_religious": 605,
+    "tv_arabic_geo": 14,
+    "arabic_geo": 19,
+    "epg_channels": 156
+  }
+}

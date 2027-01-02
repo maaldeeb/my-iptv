@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="DRTV.dk" tvg-name="DRTV" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png" group-title="عام",DRTV FHD
+https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
+#EXTINF:-1 tvg-id="TVMarineret.dk" tvg-name="TVMarineret" tvg-logo="https://i.imgur.com/r1Caske.jpg" group-title="عام",TVMarineret HD
+http://sdream.info:8080/hls/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV2Sport.dk" tvg-name="TV 2 Sport" tvg-logo="https://i.imgur.com/76Zzs5R.png" group-title="رياضة",TV 2 Sport HD
+http://57.128.184.116/stream/2586/index.m3u8
+#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk" tvg-name="TV from the Danish Parliament" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="برلماني",TV from the Danish Parliament FHD
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="TV2Bornholm.dk" tvg-name="TV 2/Bornholm" tvg-logo="https://i.imgur.com/cEOpXU6.png" group-title="منوعات",TV 2/Bornholm FHD
+https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
+#EXTINF:-1 tvg-id="TVSYD.dk" tvg-name="TV SYD" tvg-logo="https://i.imgur.com/k2jf591.png" group-title="منوعات",TV SYD FHD
+https://cdn.jwplayer.com/live/broadcast/bcZFHqNK.m3u8

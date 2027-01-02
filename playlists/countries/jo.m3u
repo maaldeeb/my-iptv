@@ -1,0 +1,31 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/maaldeeb/my-iptv/playlists/epg/guide.xml.gz"
+#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="عام",Amman TV HD
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+#EXTINF:-1 tvg-id="JordanTV.jo" tvg-name="Jordan TV" tvg-logo="https://i.imgur.com/0XozB5N.png" group-title="عام",Jordan TV FHD
+https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+#EXTINF:-1 tvg-id="AlhaqeqaAldawlia.jo" tvg-name="Alhaqeqa Aldawlia" group-title="أخبار",Alhaqeqa Aldawlia FHD
+https://ghaasiflu.online/alhqeqa/index.m3u8
+#EXTINF:-1 tvg-id="AltaghierTV.jo" tvg-name="Altaghier TV" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="أخبار",Altaghier TV FHD
+https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+#EXTINF:-1 tvg-id="JordanSport.jo" tvg-name="Jordan Sport" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="رياضة",Jordan Sport FHD
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 tvg-id="JordanSongs.jo" tvg-name="Jordan Songs" tvg-logo="https://i.imgur.com/1DE7Gmw.png" group-title="موسيقى",Jordan Songs FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanComedy.jo" tvg-name="Jordan Comedy" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="كوميديا",Jordan Comedy FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanKitchen.jo" tvg-name="Jordan Kitchen" tvg-logo="https://i.imgur.com/B45qcQX.png" group-title="طبخ",Jordan Kitchen FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanArchive.jo" tvg-name="Jordan Archive" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="منوعات",Jordan Archive FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanDrama.jo" tvg-name="Jordan Drama" tvg-logo="https://i.imgur.com/gvIAEsJ.png" group-title="منوعات",Jordan Drama FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanTourism.jo" tvg-name="Jordan Tourism" tvg-logo="https://i.imgur.com/gpeIoU9.png" group-title="منوعات",Jordan Tourism FHD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioFannJordanStudio.jo" tvg-name="Radio Fann Jordan Studio" tvg-logo="https://cdn-profiles.tunein.com/s142626/images/logod.jpg" group-title="منوعات",Radio Fann Jordan Studio FHD
+http://45.63.116.205/hls2/stream1.m3u8
+#EXTINF:-1 tvg-id="RadioYaqeenJordanCityView.jo" tvg-name="Radio Yaqeen Jordan City View" tvg-logo="https://i.imgur.com/wHOQU0R.png" group-title="منوعات",Radio Yaqeen Jordan City View FHD
+http://45.63.116.205/hls4/stream1.m3u8
+#EXTINF:-1 tvg-id="RotanaRadioJordanStudio.jo" tvg-name="Rotana Radio Jordan Studio" tvg-logo="https://i.imgur.com/xGDjlp5.png" group-title="منوعات",Rotana Radio Jordan Studio HD
+http://45.63.116.205/hls/stream1.m3u8
+#EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo" tvg-name="Rotana Tarab Jordan City View" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="منوعات",Rotana Tarab Jordan City View FHD
+http://45.63.116.205/hls3/stream1.m3u8
